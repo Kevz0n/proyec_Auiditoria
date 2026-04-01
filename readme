@@ -1,0 +1,53 @@
+Taller: Módulo de Auditoría y Reportes en Python, MySQL, Flask y HTML
+
+El nombre del estudiante es Kevyn Samuel Diaz Davila.
+
+El proyecto se llama Sistema CRUD de clientes con módulo de auditoría.
+
+La aplicación web se desarrolló con Flask y utiliza una base de datos MySQL.
+
+Se puede ejecutar con contenedores Docker.
+
+El sistema ofrece varias opciones.
+
+Puedes registrar clientes, editarlos y eliminarlos.
+
+También hay un módulo de auditoría.
+
+Este módulo registra automáticamente las acciones de inserción, actualización y eliminación.
+
+Para hacer este proyecto, se utilizaron varias tecnologías.
+
+Estas incluyen Python, Flask, MySQL, Docker, HTML, Bootstrap y CSS.
+
+El proyecto tiene la siguiente estructura:
+
+- app.py
+
+- Dockerfile
+
+- docker-compose.yml
+
+- requirements.txt
+
+- templates
+
+- static
+
+- db/init.sql
+
+Para ejecutar el proyecto, sigue estos pasos:
+
+1. Abre Docker Desktop.
+
+2. Abre una terminal en la carpeta del proyecto.
+
+3. Escribe el comando: docker compose up --build.
+
+4. Abre un navegador y escribe: http://localhost:5000.
+
+El proyecto tiene varias funcionalidades.
+
+Puedes crear un cliente, editar un cliente, eliminar un cliente y ver el historial de acciones.
+
+El módulo implementado es el de auditoría, opción A.
